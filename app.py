@@ -1,10 +1,13 @@
+import os
 import sqlite3
 from flask import Flask, render_template, request, redirect
 
 app = Flask(__name__)
 
+DB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "lostfound.db")
+
 def query(sql, values=()):
-    db = sqlite3.connect("lostfound.db")
+    db = sqlite3.connect(DB)
     rows = db.execute(sql, values).fetchall()
     db.commit()
     db.close()
