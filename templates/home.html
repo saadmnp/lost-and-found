@@ -1,0 +1,14 @@
+<link rel="stylesheet" href="/static/style.css">
+<h1>Unilak Lost and Found</h1>
+<a href="/report">Report an item</a>
+<form action="/">
+  <input name="q" placeholder="Search items">
+  <button>Search</button>
+</form>
+<ul>
+  {% for item, place, status, contact in items %}
+    <li>{{ status }}: {{ item }} at {{ place }}<br>Call: {{ contact }}</li>
+  {% else %}
+    <li>No items found.</li>
+  {% endfor %}
+</ul>

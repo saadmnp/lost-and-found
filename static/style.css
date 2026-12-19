@@ -1,0 +1,7 @@
+body { font-family: Arial, sans-serif; max-width: 500px;
+       margin: 30px auto; padding: 0 15px; background: #f4f6f8; }
+h1 { color: #0b5394; }
+input, select, button { padding: 8px; margin: 4px 0; }
+button { background: #0b5394; color: white; border: none; }
+li { background: white; padding: 10px; margin: 8px 0; list-style: none; }
+ul { padding: 0; }

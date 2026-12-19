@@ -1,0 +1,15 @@
+<link rel="stylesheet" href="/static/style.css">
+<h1>Report an Item</h1>
+<form method="POST">
+  <p>Item name: <input name="item" required></p>
+  <p>Where: <input name="place" required></p>
+  <p>Your phone number: <input name="contact" type="tel" required></p>
+  <p>Status:
+    <select name="status">
+      <option>Lost</option>
+      <option>Found</option>
+    </select>
+  </p>
+  <button>Submit</button>
+</form>
+<a href="/">Back home</a>
